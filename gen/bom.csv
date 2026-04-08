@@ -1,0 +1,8 @@
+"Row","Description","Part","References","Value","Footprint","Quantity Per PCB","Status","Datasheet","jlc-part-type","lcsc#"
+"1","Zener diode","D_Zener","D1,D2,D3,D4","11V","D_SOD-323_HandSoldering","4"," ","~","E","C22375287"
+"2","Diode","D","D5,D6,D7,D8","B5819W SL","D_SOD-123","4"," ","~","B","C8598"
+"3","Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)","Conn_01x04","J2","taps","JST_XH_S4B-XH-A-1_1x04_P2.50mm_Horizontal","1"," ","~","E","C163037"
+"4","47A Id, 55V Vds, 22mOhm Rds Single N-Channel HEXFET Power MOSFET, TO-220AB","IRLZ44N","Q1,Q2,Q3","MPT052N10","TO-220-3_Vertical","3"," ","https://www.lcsc.com/datasheet/C49424414.pdf","E","C49424414"
+"5","Resistor","R","R5,R6,R7,R8,R9,R10,R11,R12","2k2","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder","8"," ","~","B","C17520"
+"6","Resistor","R","R1,R2,R3,R4","22k","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder","4"," ","~","B","C17560"
+"7","DC Quad Optocoupler, Vce 80V, CTR 100-600%, SOP-16","LTV-247","U1","LTV-244","SOP-16_4.4x10.4mm_P1.27mm","1"," ","","E","C5143796"
